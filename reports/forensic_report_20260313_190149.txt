@@ -1,0 +1,238 @@
+CYBER FORENSIC ARTIFACT ANALYSIS REPORT
+======================================
+
+Generated: 2026-03-13 19:01:49.574309
+
+----- SYSTEM INFORMATION -----
+OS: Windows
+OS Version: 10.0.26200
+Machine: AMD64
+Processor: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+
+----- BROWSER HISTORY -----
+https://accounts.google.com/ServiceLogin?access_type=online&app_domain=https%3A%2F%2Fauthenticate.riotgames.com&authuser=0&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&dsh=S-1425388185%3A1771794674877440&flowName=GeneralOAuthFlow&o2v=2&opparams=%253F&passive=true&prompt=select_account&redirect_uri=https%3A%2F%2Fauthenticate.riotgames.com%2Fredirects%2Fgoogle&response_type=code&sacu=1&scope=openid%20profile%20email&service=lso&state=d381518cdb6f1379ed9daa930d7894fe1326f9ab3be6c3913a0679afce25
+https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ&flowName=GeneralOAuthFlow&as=S-1425388185:1771794674877440&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&requestPath=/signin/oauth/consent&pli=1#
+https://accounts.google.com/ServiceLogin?rart=ANgoxcegLzYksuVObzRKv85VqjvAnbLEY_5jUnNzTay7Dt9yBeGS0Xb0D5wvFCn4Cds17Bxd7k_UdBRZMyiKsRSQs9JPAdP2doHiU0tjFY2Pp7lSEPsGS5Q&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3D0%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%26pli%3D1&authuser=0
+https://accounts.google.com/InteractiveLogin?authuser=0&continue=https://accounts.google.com/signin/oauth/consent?authuser%3D0%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%26pli%3D1&rart=ANgoxcegLzYksuVObzRKv85VqjvAnbLEY_5jUnNzTay7Dt9yBeGS0Xb0D5wvFCn4Cds17Bxd7k_UdBRZMyiKsRSQs9JPAdP2doHiU0tjFY2Pp7lSEPsGS5Q&dsh=S372828449:1771794676945670&ifkv=ASfE1-q1t_bOBJ4IsX3G5zLT6hmW6WZD2syLnsryaivdbwBfISpn-s9Y7HCDh0I11eUdiUSmFOA68A
+https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ&flowName=GeneralOAuthFlow&as=S-1425388185%3A1771794674877440&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&requestPath=%2Fsignin%2Foauth%2Fconsent&pli=1&rapt=AEjHL4Mf40aAKChsC_jS9pzgWtP_UZ2T_uxYAweIN_bc8IVo4i1Ctgx8QiY6S8tRzVRhno2_vM6E5w6e9uDozTp7V15Hw-rqQXiImiYEHaRXtp9aDP6nZ2Y
+https://authenticate.riotgames.com/redirects/google?state=d381518cdb6f1379ed9daa930d7894fe1326f9ab3be6c3913a0679afce25&code=4%2F0AfrIepBfTO78_02ascSTKA91oI84CKCetcnu99IYe5QMJElKngGQrGE3mJWfYPMESlK4Ug&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&prompt=none
+https://authenticate.riotgames.com/?client_id=riot-client&code_challenge=i0xEe1c1jCLWc-haNlCJC1YhEZp9aqxZmuJBphB8rPM&locale=en_US&riot_theme=riot&method=google&platform=windows&redirect_uri=riotclient%3A%2F%2Fauth%2Fv1%2F%7Blogin_token%7D&riotclient_patchline=KeystoneFoundationLiveWin&riotclient_session_id=c9ae9ab3-8023-ae4f-baf4-3ad4decfd72f&sdk_version=26.1.2
+https://authenticate.riotgames.com/login?method=google&code_challenge=i0xEe1c1jCLWc-haNlCJC1YhEZp9aqxZmuJBphB8rPM&redirect_uri=riotclient%3A%2F%2Fauth%2Fv1%2F%7Blogin_token%7D&locale=en_US&client_id=riot-client&remember=false&riot_theme=riot&riotclient_product_id=&riotclient_patchline=KeystoneFoundationLiveWin&riotclient_session_id=c9ae9ab3-8023-ae4f-baf4-3ad4decfd72f&sdk_version=26.1.2.0&platform=windows
+https://accounts.google.com/o/oauth2/v2/auth?client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fauthenticate.riotgames.com%2Fredirects%2Fgoogle&state=d381518cdb6f1379ed9daa930d7894fe1326f9ab3be6c3913a0679afce25&response_type=code&access_type=online&prompt=select_account&scope=openid%20profile%20email
+https://accounts.google.com/v3/signin/accountchooser?access_type=online&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&prompt=select_account&redirect_uri=https%3A%2F%2Fauthenticate.riotgames.com%2Fredirects%2Fgoogle&response_type=code&scope=openid+profile+email&state=d381518cdb6f1379ed9daa930d7894fe1326f9ab3be6c3913a0679afce25&dsh=S-1425388185%3A1771794674877440&o2v=2&service=lso&flowName=GeneralOAuthFlow&opparams=%253F&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fauthenticate.riotgames.com
+https://accounts.google.com/v3/signin/challenge/pwd?TL=AHU8sQvraCAINv97ucbRK7BazuRweddVUwbc63M9WAKWRf7Ns5Xm3CypSdyjVgxF&cid=1&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&dsh=S-1069976094%3A1771793458058398&ec=asw-gmail-globalnav-signin&flowEntry=AccountChooser&flowName=GlifWebSignIn&service=mail
+https://accounts.google.com/AccountChooser/signinchooser?service=mail&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&flowName=GlifWebSignIn&flowEntry=AccountChooser&ec=asw-gmail-globalnav-signin
+https://accounts.google.com/AccountChooser?service=mail&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&flowName=GlifWebSignIn&flowEntry=AccountChooser&ec=asw-gmail-globalnav-signin
+https://accounts.google.com/v3/signin/accountchooser?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ec=asw-gmail-globalnav-signin&flowEntry=AccountChooser&flowName=GlifWebSignIn&service=mail&dsh=S-1069976094%3A1771793458058398
+https://mail.google.com/mail/?tab=rm&ogbl
+https://mail.google.com/mail/u/0/?tab=rm&ogbl
+https://accounts.google.com/ServiceLogin?service=mail&passive=1209600&osid=1&continue=https://mail.google.com/mail/u/0/?tab%3Drm%26ogbl&followup=https://mail.google.com/mail/u/0/?tab%3Drm%26ogbl&emr=1
+https://workspace.google.com/intl/en-US/gmail/
+https://cloudconvert.com/mp4-to-mp3
+https://cloudconvert.com/mp4-converter
+
+----- SUSPICIOUS DOMAINS -----
+https://www.kaggle.com/datasets/akashkr/phishing-website-dataset?resource=download
+https://www.kaggle.com/account/sso/authenticate/Google/return?returnUrl=%2Fdatasets%2Fakashkr%2Fphishing-website-dataset%2Fversions%2F2%3Fresource%3Ddownload
+
+----- DOWNLOAD HISTORY -----
+1743741307257.jpg
+1743741337462 (1).jpg
+1743741337462.jpg
+18-Feb-2026.xlsx
+19-02-26 Thursday.xlsx
+23BCE7159 (1).pdf
+23BCE7159 (2).pdf
+23BCE7159 (3).pdf
+23BCE7159.pdf
+23BCE7159_AP2024252000866_Experiment-1.docx
+23BCE7159_AP2024254000385_DA01.pdf
+23BCE7159_AP2025262001328_Experiment-4.pdf
+23BCE7159_lab_assignment-3.pdf
+23BCE7159_lab_assignment-4.pdf
+23BCE7159_WEEK6 (1).pdf
+23BCE7159_WEEK6.pdf
+23BCE7159_WEEK7 (1).pdf
+23BCE7159_WEEK7.pdf
+23bce7159_WEEK8.docx (1).pdf
+23bce7159_WEEK8.docx.pdf
+
+----- USB DEVICE HISTORY -----
+USB\ROOT_HUB30\4&6D00D9D&0&0
+USB4\ROOT_DEVICE_ROUTER&VID_8086&PID_466D\4&917545B&0&0
+USB4\ROOT_DEVICE_ROUTER&VID_8086&PID_463E\4&1267DAB&0&0
+USB\VID_0BDA&PID_0411\5&9D0C004&0&2
+USB\VID_1A2C&PID_2124\6&81811BD&1&1
+USB\VID_0BDA&PID_5411\5&113CFE08&0&1
+USB\ROOT_HUB30\4&FAE7ABE&0&0
+USB\VID_32C2&PID_0066\6&81811BD&1&3
+
+----- RECENT FILES -----
+AutomaticDestinations
+CustomDestinations
+desktop.ini
+
+----- SUSPICIOUS FILES -----
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jabswitch.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jaccessinspector.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jaccesswalker.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jar.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jarsigner.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\java.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javac.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javadoc.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javap.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javaw.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jcmd.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jconsole.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jdb.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jdeprscan.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jdeps.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jfr.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jhsdb.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jimage.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jinfo.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jlink.exe
+C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jmap.exe
+
+----- TEMP FILES -----
+C:\Users\PC01\AppData\Local\Temp\.ses
+C:\Users\PC01\AppData\Local\Temp\02e14554-fed6-46a1-883e-b0fc4920fc3b.tmp.wasm
+C:\Users\PC01\AppData\Local\Temp\0490dc80-786d-447d-88f3-e43e14e54fce.tmp.ttf
+C:\Users\PC01\AppData\Local\Temp\052b59c9-487d-4ac6-9afe-cadd6663ad48.tmp.html
+C:\Users\PC01\AppData\Local\Temp\06e3e7fa-f259-4d2b-9b69-0b0f86543b3a.tmp.html
+C:\Users\PC01\AppData\Local\Temp\080709df-984c-41c5-9445-94b789e4f150.tmp.mp3
+C:\Users\PC01\AppData\Local\Temp\13815510-72e2-4bac-811e-f5e4c140453b.tmp.woff2
+C:\Users\PC01\AppData\Local\Temp\13d2b10b-769e-4fb9-adf8-9debb46462ed.tmp.webm
+C:\Users\PC01\AppData\Local\Temp\17fc67bc-ff33-43ca-9c5f-8313342de57c.tmp.js
+C:\Users\PC01\AppData\Local\Temp\180a0596-1623-461a-9493-ad9a45725f9a.tmp.woff2
+C:\Users\PC01\AppData\Local\Temp\18daec8e-0ad9-4133-820c-d8eec0798dba.tmp.mp3
+C:\Users\PC01\AppData\Local\Temp\1942bc3f-28ea-4f6e-916c-9f978d1987eb.tmp.woff2
+C:\Users\PC01\AppData\Local\Temp\1bc530c6-b2c6-48df-9bfa-da3a7169d3d6.tmp.ttf
+C:\Users\PC01\AppData\Local\Temp\1d1e77eb-bda6-4afc-b20e-3407a7f8ea24.tmp.mp3
+C:\Users\PC01\AppData\Local\Temp\1eaf5dd1-202c-45fa-9e1c-43cf3a0c8d4d.tmp.html
+C:\Users\PC01\AppData\Local\Temp\2079141b-4e30-4b97-b36a-dcbfb4fa19b1.tmp.woff2
+C:\Users\PC01\AppData\Local\Temp\20963c3a-ddb2-4c0f-9dea-fe91fb5447d9.tmp.mp3
+C:\Users\PC01\AppData\Local\Temp\22051841-e504-4ad3-8f2f-a58d9ef7435b.tmp.woff2
+C:\Users\PC01\AppData\Local\Temp\283135d8-1abe-493c-b549-af0e6fe69d89.tmp.mp3
+C:\Users\PC01\AppData\Local\Temp\29327579-71e6-462e-b145-6573563bbf75.tmp.mp4
+
+----- TERMINAL HISTORY -----
+python -m pip install six
+pip install --upgrade --force-reinstall pandas python-dateutil six
+python main.py
+clear all
+python main.py
+clear all
+python main.py
+clear all
+pip install pandas numpy scikit-learn tensorflow matplotlib
+python main1.py
+clear all
+python main1.py
+ls
+python main1.py
+clear
+python main1.py
+clear all
+python main.py
+clear all
+python main.py
+
+----- NETWORK CONFIGURATION -----
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Aarush
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-13
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 08-8E-90-1F-0C-DA
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 0A-8E-90-1F-0C-D9
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6E AX211 160MHz
+   Physical Address. . . . . . . . . : 08-8E-90-1F-0C-D9
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv4 Address. . . . . . . . . . . : 172.20.35.214(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : Friday, 13 March 2026 3:27:34 pm
+   Lease Expires . . . . . . . . . . : Friday, 13 March 2026 8:34:19 pm
+   Default Gateway . . . . . . . . . : 172.20.32.10
+   DHCP Server . . . . . . . . . . . : 172.20.32.10
+   DNS Servers . . . . . . . . . . . : 172.20.32.10
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+----- TRASH / RECYCLE BIN FILES -----
+$I0BC9OW.exe
+$I0I61DZ.java
+$I1IBD9B.png
+$I1WBNY5.png
+$I2GG35M.pdf
+$I3E9TRT.pptx
+$I3O5BOR.png
+$I3ZP9VS.png
+$I447SOR.jpg
+$I4VMU6D.pdf
+$I57OPRU.png
+$I5ID1DW.wbk
+$I5JRUQM.png
+$I5QL21W.pdf
+$I5VKSVU.txt
+$I5X03LC.txt
+$I6M6QI0.png
+$I76SP53.json
+$I7DMISB.pptx
+$I7KTY9L.png
+
+----- FORENSIC TIMELINE -----
+19:01:49 - Visited website: https://accounts.google.com/ServiceLogin?access_type=online&app_domain=https%3A%2F%2Fauthenticate.riotgames.com&authuser=0&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&dsh=S-1425388185%3A1771794674877440&flowName=GeneralOAuthFlow&o2v=2&opparams=%253F&passive=true&prompt=select_account&redirect_uri=https%3A%2F%2Fauthenticate.riotgames.com%2Fredirects%2Fgoogle&response_type=code&sacu=1&scope=openid%20profile%20email&service=lso&state=d381518cdb6f1379ed9daa930d7894fe1326f9ab3be6c3913a0679afce25
+19:01:49 - Visited website: https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ&flowName=GeneralOAuthFlow&as=S-1425388185:1771794674877440&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&requestPath=/signin/oauth/consent&pli=1#
+19:01:49 - Visited website: https://accounts.google.com/ServiceLogin?rart=ANgoxcegLzYksuVObzRKv85VqjvAnbLEY_5jUnNzTay7Dt9yBeGS0Xb0D5wvFCn4Cds17Bxd7k_UdBRZMyiKsRSQs9JPAdP2doHiU0tjFY2Pp7lSEPsGS5Q&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3D0%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%26pli%3D1&authuser=0
+19:01:49 - Visited website: https://accounts.google.com/InteractiveLogin?authuser=0&continue=https://accounts.google.com/signin/oauth/consent?authuser%3D0%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%26pli%3D1&rart=ANgoxcegLzYksuVObzRKv85VqjvAnbLEY_5jUnNzTay7Dt9yBeGS0Xb0D5wvFCn4Cds17Bxd7k_UdBRZMyiKsRSQs9JPAdP2doHiU0tjFY2Pp7lSEPsGS5Q&dsh=S372828449:1771794676945670&ifkv=ASfE1-q1t_bOBJ4IsX3G5zLT6hmW6WZD2syLnsryaivdbwBfISpn-s9Y7HCDh0I11eUdiUSmFOA68A
+19:01:49 - Visited website: https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ&flowName=GeneralOAuthFlow&as=S-1425388185%3A1771794674877440&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&requestPath=%2Fsignin%2Foauth%2Fconsent&pli=1&rapt=AEjHL4Mf40aAKChsC_jS9pzgWtP_UZ2T_uxYAweIN_bc8IVo4i1Ctgx8QiY6S8tRzVRhno2_vM6E5w6e9uDozTp7V15Hw-rqQXiImiYEHaRXtp9aDP6nZ2Y
+19:01:49 - Downloaded file: 1743741307257.jpg
+19:01:49 - Downloaded file: 1743741337462 (1).jpg
+19:01:49 - Downloaded file: 1743741337462.jpg
+19:01:49 - Downloaded file: 18-Feb-2026.xlsx
+19:01:49 - Downloaded file: 19-02-26 Thursday.xlsx
+19:01:49 - Suspicious file detected: C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jabswitch.exe
+19:01:49 - Suspicious file detected: C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jaccessinspector.exe
+19:01:49 - Suspicious file detected: C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jaccesswalker.exe
+19:01:49 - Suspicious file detected: C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jar.exe
+19:01:49 - Suspicious file detected: C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jarsigner.exe
+
+----- RISK SCORE -----
+Activity Risk Score: 100
