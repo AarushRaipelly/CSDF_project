@@ -1,0 +1,76 @@
+============================================================
+  CYBER FORENSIC ARTIFACT EXTRACTOR — REPORT
+============================================================
+  Hostname   : Aarush
+  OS         : Windows 11
+  Timestamp  : 2026-04-18 15:32:03
+  Report ID  : 1
+============================================================
+
+----- RISK ASSESSMENT -----
+  Risk Score  : 100 / 100
+  Risk Level  : High
+
+----- SUMMARY -----
+  Browser Entries             : 60
+  Downloads                   : 20
+  Usb Events                  : 8
+  Recent Files                : 3
+  Suspicious Files            : 21
+  Suspicious Domains          : 0
+  Anomalies Detected          : 2
+
+----- BROWSER HISTORY (last 20) -----
+  https://chatgpt.com/c/69df533b-81a0-83a6-a03e-0d209f46ba64
+  https://chatgpt.com/
+  https://auth.openai.com/api/accounts/authorize?client_id=app_X8zY6vW2pQ9tR3dE7nK1jL5gH&scope=openid%20email%20profile%20offline_access%20model.request%20model.read%20organization.read%20organization.write&response_type=code&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fapi%2Fauth%2Fcallback%2Fopenai&audience=https%3A%2F%2Fapi.openai.com%2Fv1&device_id=7433c7fa-a3d9-49d3-b558-29e86f262c1a&prompt=login&ext-oai-did=7433c7fa-a3d9-49d3-b558-29e86f262c1a&auth_session_logging_id=fd1a7700-0ca5-4886-8f84-e251c3ee817d&screen_hint=login_or_signup&connection=google-oauth2&state=pPeuU5N7FoOwIPL4oAuRQUfvASNJoJcHEk_GLSBEqY0
+  https://accounts.google.com/o/oauth2/v2/auth?response_type=code&client_id=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fauth.openai.com%2Fapi%2Faccounts%2Fcallback%2Fgoogle&scope=openid+profile+email&state=35bd3069-4771-40bb-a743-b3b9d48ebcc3&audience=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&nonce=5ihusWq2fS9cJhju7x1X
+  https://auth.openai.com/api/accounts/callback/google?state=35bd3069-4771-40bb-a743-b3b9d48ebcc3&iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Aci98E_GZrIqA9uzc4JOTlasDjvEWpPPZCrnThfUfBcTQu8zWOCgPJ2H9GLmqjgHMdbSwQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&prompt=none
+  https://chatgpt.com/api/auth/callback/openai?code=ac_4M3bb3Ed5VZIjgIYhe0oNbAENaxeaGlRHA6ictL9pqk.iJxe4sil-PcSSlh6YIQbJWUmpkQ0dAumiFTtS23aUD4&scope=openid+email+profile+offline_access+model.request+model.read+organization.read+organization.write&state=pPeuU5N7FoOwIPL4oAuRQUfvASNJoJcHEk_GLSBEqY0
+  https://www.google.com/search?q=chat+gtp&rlz=1C1RXQR_enIN1077IN1077&oq=ch&gs_lcrp=EgZjaHJvbWUqDQgCEAAYgwEYsQMYgAQyDAgAEEUYORixAxiABDIHCAEQABiABDINCAIQABiDARixAxiABDINCAMQABiDARixAxiABDIGCAQQBRhAMgYIBRAFGEAyBggGEAUYQDIGCAcQBRhA0gEIMjE0MWowajeoAgCwAgA&sourceid=chrome&ie=UTF-8
+  https://accounts.google.com/ServiceLogin?access_type=online&app_domain=https%3A%2F%2Fauthenticate.riotgames.com&authuser=0&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&dsh=S-1425388185%3A1771794674877440&flowName=GeneralOAuthFlow&o2v=2&opparams=%253F&passive=true&prompt=select_account&redirect_uri=https%3A%2F%2Fauthenticate.riotgames.com%2Fredirects%2Fgoogle&response_type=code&sacu=1&scope=openid%20profile%20email&service=lso&state=d381518cdb6f1379ed9daa930d7894fe1326f9ab3be6c3913a0679afce25
+  https://accounts.google.com/signin/oauth/consent?authuser=0&part=AJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ&flowName=GeneralOAuthFlow&as=S-1425388185:1771794674877440&client_id=187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com&requestPath=/signin/oauth/consent&pli=1#
+  https://accounts.google.com/ServiceLogin?rart=ANgoxcegLzYksuVObzRKv85VqjvAnbLEY_5jUnNzTay7Dt9yBeGS0Xb0D5wvFCn4Cds17Bxd7k_UdBRZMyiKsRSQs9JPAdP2doHiU0tjFY2Pp7lSEPsGS5Q&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3D0%26part%3DAJi8hAOJlUWDKrpFoOJ1OIPBL7Mgy_AdiDb6SQWVK0z4ZqNenFO_4UwB6szsXP-lDPd7tfTF8C1lnX4VZY3mhxdFydOMS-MT4zon6c8s_O2RGuEJ6rdKZpmc-F74-xTEncpZV_uZ76OTsMXMZbx5EufH4thG8g2poQ1bbvlE9-qZvu0r6KETTgjVztpz2HpRSCU3v0Xfwso-Ihd3OJYmSs925ZgH7JJfc9AV0flVQ6feyeh2MkM2Teyz1PTx3UGwKFLAizszU3W87o5JNPeIVqkUuN14f4xI-ETmImnwM8Asf163Efu6fGJxJjTd35KggsaprIpgfauS9Yv7eIh-5So786pVLQFBC7Td9CF1D8RghsvucztFvfkKlzpcHETWql9vbNk43VpNGnP73f_jrZmk5Mi27SEvSDvLGkhFxGjY_xaqZAw-7vU50eoa0z6UCDQbmQnzO3a9awi3jn0UjBsG0w_6MZ8zSgbEEv9lkwIikGH-H1DlcmQ%26flowName%3DGeneralOAuthFlow%26as%3DS-1425388185%253A1771794674877440%26client_id%3D187685766663-ct6bdnthcq6jlllecpg1guhthoc7i8vv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%26pli%3D1&authuser=0
+  https://accounts.google.com/v3/signin/challenge/pwd?TL=AIgtPP2Gi6_9zyDsf5_EZin5aQYADL2kM95bHhqDIguhQSJbpl0wabebp8TO68i3&checkConnection=youtube%3A191&checkedDomains=youtube&cid=1&continue=https%3A%2F%2Fwww.google.com%2F&dsh=S-1694358073%3A1776243449274912&flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=AT1y2_W60veCGtzUXPiWr6bl9A7RGf5a0WnZ7KHfPuUSg-YaznY9YoTD_4XWNrqCzUQjKKxJF2KTQQ&pstMsg=1
+  https://accounts.google.com/AddSession?Email=15sh0313%40hyd.silveroaks.co.in&continue=https%3A%2F%2Fwww.google.com%2F
+  https://accounts.google.com/ServiceLogin?continue=https%3A%2F%2Fwww.google.com%2F&Email=15sh0313%40hyd.silveroaks.co.in
+  https://accounts.google.com/InteractiveLogin?Email=15sh0313@hyd.silveroaks.co.in&continue=https://www.google.com/&dsh=S-1694358073:1776243449274912
+  https://accounts.google.com/v3/signin/identifier?Email=15sh0313%40hyd.silveroaks.co.in&continue=https%3A%2F%2Fwww.google.com%2F&dsh=S-1694358073%3A1776243449274912&flowName=GlifWebSignIn&flowEntry=ServiceLogin&ifkv=AT1y2_W60veCGtzUXPiWr6bl9A7RGf5a0WnZ7KHfPuUSg-YaznY9YoTD_4XWNrqCzUQjKKxJF2KTQQ
+  https://auth.openai.com/api/accounts/authorize?client_id=app_X8zY6vW2pQ9tR3dE7nK1jL5gH&scope=openid%20email%20profile%20offline_access%20model.request%20model.read%20organization.read%20organization.write&response_type=code&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fapi%2Fauth%2Fcallback%2Fopenai&audience=https%3A%2F%2Fapi.openai.com%2Fv1&device_id=7ede5e29-ebee-4b4b-8b5e-5c9602af7742&prompt=login&ext-oai-did=7ede5e29-ebee-4b4b-8b5e-5c9602af7742&auth_session_logging_id=5d6de9bc-54e7-4222-b041-059ebb927486&screen_hint=login_or_signup&connection=google-oauth2&state=C7ETF329dq4YWTj_UJqJgpyFLdtVZbRlM2ZCin_HpzU
+  https://accounts.google.com/o/oauth2/v2/auth?response_type=code&client_id=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fauth.openai.com%2Fapi%2Faccounts%2Fcallback%2Fgoogle&scope=openid+profile+email&state=ab6ae7f5-4d2e-41af-b762-13edaf9a7374&audience=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&nonce=IMVdEAXj6yiuoyiqJVME
+  https://accounts.google.com/v3/signin/accountchooser?audience=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&client_id=799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&nonce=IMVdEAXj6yiuoyiqJVME&redirect_uri=https%3A%2F%2Fauth.openai.com%2Fapi%2Faccounts%2Fcallback%2Fgoogle&response_type=code&scope=openid+profile+email&state=ab6ae7f5-4d2e-41af-b762-13edaf9a7374&dsh=S221230597%3A1776243445693575&o2v=2&service=lso&flowName=GeneralOAuthFlow&opparams=%253Faudience%253D799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOWvFtl7186lVQn4BI2PyrN4FRoGVg7N0n4LOAyxKZ4O3fDVz26b7OIjKhL4JOTW8DIcU86ANJInIxQahXacYTCOjNr-2hqx3PrSnSDJpNYdpg-DkA7GAwnITYMSJ_kqB2ZQMvo9XXr9x7xKCEY-ur92Zfx_9SLX8-J0Gjrye2szf85otDceGYMj5c-2fk9NVmta1xTz6yE6Tv5btUCjfEpyEJzrp88Iv4bPKqC0478UNJwdQqGt9Krpw0gKz0lHPoGOoodKF7q89yAOBI5-E4UDt0jZXbSLsfdm3WCzT-DzIIGSxPS6UxlaHVl7ThynD83pxpcaW1CQrp3iAtO8qbuUoTU6pGM_pExK-KmPbFi4wZh7W4MxhgtcfsjKolS-NbmWXMcvDJmoSs4TlvpWMOqwyHdF73nc3Zi18YHAQeUTyCjykrJ2y1_5sN5X6RMbYZH8kVzbqBeapYDljiFo3NZYaDQmA%26flowName%3DGeneralOAuthFlow%26as%3DS221230597%253A1776243445693575%26client_id%3D799222349882-ne3i0s9jdm5s0p7ll2d7tlsi1vc1halt.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fauth.openai.com
+  https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjSneW0vu-TAxUswUwCHWe7I1MYACICCAEQABoCdG0&co=1&ase=2&gclid=EAIaIQobChMI0p3ltL7vkwMVLMFMAh1nuyNTEAAYASAAEgJR6_D_BwE&cid=CAASugHkaLFNTvE1puqhl6jh6tssIRCoFyrHa30CQq3_RI9xC17gFS-tqbXdTaIqklVUYUwyzO8P8Oz7cy5fZnJ_Ms9zTjujr3hjaWI6PzaTMG4PRud4_eG2q5RTro1TFZsW8j_yjmGXuqWdIP9NdWk8obJfWStOXJz7jYsJ6F__qNdGteLzopTTZ_uSi6Of5p7E3GYauqsrVevmEtvFcTwUVXclBchbGXrRE6I2-b1Wa2cSWyxVjtJ1cZG5cow&cce=2&category=acrcp_v1_32&sig=AOD64_097pjkxUns7-4bz0OmaHv3M1UISg&q&nis=6&ch=1&adurl=https://chatgpt.com?utm_source%3Dgoogle%26utm_medium%3Dpaid_search%26utm_campaign%3DGOOG_C_SEM_GBR_Core_CHT_BAU_ACQ_PER_MIX_ALL_APAC_IN_EN_032525%26c_id%3D22370388714%26c_agid%3D177344203135%26c_crid%3D741704613486%26c_kwid%3Dkwd-1927227100722%26c_ims%3D%26c_pms%3D9040204%26c_nw%3Dg%26c_dvc%3Dc%26gad_source%3D1%26gad_campaignid%3D22370388714%26gbraid%3D0AAAAA-I0E5cgY3hUSoBiPB6iABNU2NRuv%26gclid%3DEAIaIQobChMI0p3ltL7vkwMVLMFMAh1nuyNTEAAYASAAEgJR6_D_BwE&ved=2ahUKEwiOm-C0vu-TAxUsqFYBHUzHNNEQ0Qx6BAgMEAE
+  https://chatgpt.com/?utm_source=google&utm_medium=paid_search&utm_campaign=GOOG_C_SEM_GBR_Core_CHT_BAU_ACQ_PER_MIX_ALL_APAC_IN_EN_032525&c_id=22370388714&c_agid=177344203135&c_crid=741704613486&c_kwid=kwd-1927227100722&c_ims=&c_pms=9040204&c_nw=g&c_dvc=c&gad_source=1&gad_campaignid=22370388714&gbraid=0AAAAA-I0E5cgY3hUSoBiPB6iABNU2NRuv&gclid=EAIaIQobChMI0p3ltL7vkwMVLMFMAh1nuyNTEAAYASAAEgJR6_D_BwE
+
+----- SUSPICIOUS FILES -----
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jabswitch.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jaccessinspector.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jaccesswalker.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jar.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jarsigner.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\java.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javac.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javadoc.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javap.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\javaw.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jcmd.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jconsole.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jdb.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jdeprscan.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jdeps.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jfr.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jhsdb.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jimage.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jinfo.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jlink.exe
+  C:\Users\PC01\.jdks\openjdk-23.0.1\bin\jmap.exe
+
+----- SUSPICIOUS DOMAINS -----
+
+----- ML ANOMALIES (High Risk) -----
+  [High] AutomaticDestinations  (score: -0.3241)
+  [High] CustomDestinations  (score: -0.3241)
+
+============================================================
+  END OF REPORT
+============================================================

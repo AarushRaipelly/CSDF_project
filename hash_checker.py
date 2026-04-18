@@ -26,6 +26,12 @@ def hash_files(file_list):
 
     for file_path in file_list:
 
+        if isinstance(file_path, dict):
+            file_path = file_path.get("file")
+
+        if not file_path:
+            continue
+
         if os.path.exists(file_path):
 
             file_hash = calculate_hash(file_path)
@@ -36,3 +42,7 @@ def hash_files(file_list):
     print("File hashing completed")
 
     return hash_results
+
+
+def check_hashes(file_list):
+    return [{"file": k, "sha256": v, "md5": ""} for k, v in hash_files(file_list).items()]

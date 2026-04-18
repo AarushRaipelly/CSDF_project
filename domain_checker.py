@@ -25,3 +25,4 @@ def find_suspicious_domains(history):
         pass
 
     return suspicious_domains
+detect_suspicious_domains = find_suspicious_domains

@@ -1,71 +1,62 @@
 import os
+import json
+import platform
+import socket
 from datetime import datetime
 
+REPORTS_DIR = os.path.join(os.path.dirname(__file__), "reports")
 
-def generate_report(system_info, history, downloads, usb, recent, suspicious,
-                    domains, score, temp_files, terminal, network, trash, timeline):
+def generate_report(data: dict):
+    os.makedirs(REPORTS_DIR, exist_ok=True)
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    filename = os.path.join(REPORTS_DIR, f"forensic_report_{timestamp}.txt")
 
-    if not os.path.exists("reports"):
-        os.makedirs("reports")
+    score = data.get("score", 0)
+    risk_level = data.get("risk_level", "Unknown")
+    summary = data.get("summary", {})
+    anomalies = data.get("anomalies", [])
 
-    report_name = f"reports/forensic_report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
+    lines = [
+        "=" * 60,
+        "  CYBER FORENSIC ARTIFACT EXTRACTOR — REPORT",
+        "=" * 60,
+        f"  Hostname   : {socket.gethostname()}",
+        f"  OS         : {platform.system()} {platform.release()}",
+        f"  Timestamp  : {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+        f"  Report ID  : {data.get('report_id', 'N/A')}",
+        "=" * 60,
+        "",
+        "----- RISK ASSESSMENT -----",
+        f"  Risk Score  : {score} / 100",
+        f"  Risk Level  : {risk_level}",
+        "",
+        "----- SUMMARY -----",
+    ]
 
-    with open(report_name, "w", encoding="utf-8") as report:
+    for k, v in summary.items():
+        lines.append(f"  {k.replace('_', ' ').title():<28}: {v}")
 
-        report.write("CYBER FORENSIC ARTIFACT ANALYSIS REPORT\n")
-        report.write("======================================\n\n")
+    lines += ["", "----- BROWSER HISTORY (last 20) -----"]
+    for entry in data.get("history", [])[:20]:
+        lines.append(f"  {entry}")
 
-        report.write(f"Generated: {datetime.now()}\n\n")
+    lines += ["", "----- SUSPICIOUS FILES -----"]
+    for f in data.get("suspicious", []):
+        lines.append(f"  {f}")
 
-        report.write("----- SYSTEM INFORMATION -----\n")
-        for key, value in system_info.items():
-            report.write(f"{key}: {value}\n")
+    lines += ["", "----- SUSPICIOUS DOMAINS -----"]
+    for d in data.get("domains", []):
+        lines.append(f"  {d}")
 
-        report.write("\n----- BROWSER HISTORY -----\n")
-        for url in history[:20]:
-            report.write(url + "\n")
+    lines += ["", "----- ML ANOMALIES (High Risk) -----"]
+    high_risk = [a for a in anomalies if a.get("risk") == "High"]
+    for a in high_risk[:30]:
+        lines.append(f"  [{a['risk']}] {a['file']}  (score: {a['anomaly_score']})")
 
-        report.write("\n----- SUSPICIOUS DOMAINS -----\n")
-        for domain in domains:
-            report.write(domain + "\n")
+    lines += ["", "=" * 60, "  END OF REPORT", "=" * 60]
 
-        report.write("\n----- DOWNLOAD HISTORY -----\n")
-        for file in downloads:
-            report.write(file + "\n")
+    with open(filename, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
 
-        report.write("\n----- USB DEVICE HISTORY -----\n")
-        for device in usb:
-            report.write(device + "\n")
-
-        report.write("\n----- RECENT FILES -----\n")
-        for file in recent:
-            report.write(file + "\n")
-
-        report.write("\n----- SUSPICIOUS FILES -----\n")
-        for file in suspicious:
-            report.write(file + "\n")
-
-        report.write("\n----- TEMP FILES -----\n")
-        for file in temp_files:
-            report.write(file + "\n")
-
-        report.write("\n----- TERMINAL HISTORY -----\n")
-        for cmd in terminal:
-            report.write(cmd + "\n")
-
-        report.write("\n----- NETWORK CONFIGURATION -----\n")
-        for line in network:
-            report.write(line + "\n")
-
-        report.write("\n----- TRASH / RECYCLE BIN FILES -----\n")
-        for file in trash:
-            report.write(file + "\n")
-
-        report.write("\n----- FORENSIC TIMELINE -----\n")
-        for event in timeline:
-            report.write(event + "\n")
-
-        report.write("\n----- RISK SCORE -----\n")
-        report.write(f"Activity Risk Score: {score}\n")
-
-    print(f"\nReport generated successfully: {report_name}")
+    print(f"\n[+] Report saved: {filename}")
+    return filename
