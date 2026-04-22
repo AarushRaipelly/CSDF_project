@@ -1,0 +1,103 @@
+============================================================
+  CYBER FORENSIC ARTIFACT EXTRACTOR — REPORT
+============================================================
+  Hostname   : Aarush
+  OS         : Windows 11
+  Timestamp  : 2026-04-22 15:46:53
+  Report ID  : 9
+============================================================
+
+----- RISK ASSESSMENT -----
+  Risk Score  : 100 / 100
+  Risk Level  : High
+
+----- SUMMARY -----
+  Browser Entries             : 60
+  Downloads                   : 20
+  Usb Events                  : 4
+  Recent Files                : 3
+  Suspicious Files            : 50
+  Suspicious Domains          : 0
+  Anomalies Detected          : 0
+
+----- BROWSER HISTORY (last 20) -----
+  https://claude.ai/chat/1e55a9de-cec0-488f-9ac9-f96caa3ca2d1
+  https://chatgpt.com/c/69e5fbe5-a7e8-8320-9465-894b476690cc
+  https://community.truecaller.com/
+  https://www.google.com/url?q=https://community.truecaller.com/index.php?app%3Dcore%26module%3Dsystem%26controller%3Dredirect%26url%3Dhttps://community.truecaller.com/index.php?app%3Dcore%2526module%3Dsystem%2526controller%3Dregister%2526do%3Dvalidate%2526vid%3D0fd93d203b59a505dba46e728527a0f6%2526mid%3D409286%2526security_key%3D5a4ab056920d557ce59d5acced25a3fa%26key%3Dbe8b3722e241f58eb6ae9ba6e5a7062d4f1981da8c814e0ac521f4e282fb1ac8%26email%3D1%26type%3Dregistration_validate&source=gmail&ust=1776772009595000&usg=AOvVaw0o4pcusAFpiwf1n_VdmKLh
+  https://community.truecaller.com/index.php?app=core&module=system&controller=redirect&url=https://community.truecaller.com/index.php?app=core%26module=system%26controller=register%26do=validate%26vid=0fd93d203b59a505dba46e728527a0f6%26mid=409286%26security_key=5a4ab056920d557ce59d5acced25a3fa&key=be8b3722e241f58eb6ae9ba6e5a7062d4f1981da8c814e0ac521f4e282fb1ac8&email=1&type=registration_validate
+  https://community.truecaller.com/register/?url=https://community.truecaller.com/index.php?app=core&do=validate&vid=0fd93d203b59a505dba46e728527a0f6&mid=409286&security_key=5a4ab056920d557ce59d5acced25a3fa&key=be8b3722e241f58eb6ae9ba6e5a7062d4f1981da8c814e0ac521f4e282fb1ac8&email=1&type=registration_validate
+  https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQgLPVXCDdkBxWZqRHcttKWfJvd
+  https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox
+  https://mail.google.com/mail/?tab=rm&ogbl
+  https://mail.google.com/mail/u/0/?tab=rm&ogbl
+  https://accounts.google.com/o/oauth2/v2/auth?gsiwebsdk=3&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&scope=openid%20profile%20email&redirect_uri=storagerelay%3A%2F%2Fhttps%2Fclaude.ai%3Fid%3Dauth573595&prompt=consent&access_type=offline&response_type=code&include_granted_scopes=true&enable_granular_consent=true
+  https://accounts.google.com/v3/signin/accountchooser?access_type=offline&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&enable_granular_consent=true&gsiwebsdk=3&include_granted_scopes=true&prompt=consent&redirect_uri=storagerelay%3A%2F%2Fhttps%2Fclaude.ai%3Fid%3Dauth573595&response_type=code&scope=openid+profile+email&dsh=S520747304%3A1776631718686159&o2v=2&service=lso&flowName=GeneralOAuthFlow&opparams=%253Fenable_granular_consent%253Dtrue&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPFRdp8dzOoW8rgpLgSZQg0WOFggupSpYX4U9xId25k90v67dQ8E7Z_yHa3rNh9BgwsKconP16OEer0uVIMdu8lSGI7tfl7b7q84kMhnEof4Pfn0YFTUf61cuNJgZUebCZYWaHVLoR4fYrHDfUJKe3CDxZXE0Q7B4eHYo7gCA5jLWl9AXb74Y9mPjv-pHm3KuHZppmSiIp5wjfq5cN-R-Ii7tRiLWRemaA6o6vZ_9xsMuC-BIbjN1Lyo2Or3iGd1-xP6y1r-Ygf79z3hDByForaPymGDcgqXMN75cjJhZzgsNyzH63jhwp_6KyL82aijE_teVf9k84psIGe3T9y7avsFgbWq8XxQIowxW8SBALqDPUtkdBIdgfNFa-xBlEwg-oli5twnTMBicaDhMqoe6WxbL3nPCx2mnfvnTlPMfRiEkskbU79icViVldr1H4sBva3uyqp8eDKT4mYUnTpSbu3vOubUg%26flowName%3DGeneralOAuthFlow%26as%3DS520747304%253A1776631718686159%26client_id%3D1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fclaude.ai
+  https://claude.ai/
+  https://claude.ai/login
+  https://www.google.com/search?q=claude+ai&rlz=1C1RXQR_enIN1077IN1077&oq=cl&gs_lcrp=EgZjaHJvbWUqDQgCEAAYgwEYsQMYgAQyBggAEEUYOTINCAEQABiDARixAxiABDINCAIQABiDARixAxiABDIQCAMQABiDARixAxiABBiKBTINCAQQABiDARixAxiABDIKCAUQABixAxiABDINCAYQABiDARixAxiABDIQCAcQABiDARixAxiABBiKBTIKCAgQABixAxiABDIQCAkQLhjHARixAxjRAxiABNIBCDE5ODJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
+  https://www.google.com/search?q=claude+ai&rlz=1C1RXQR_enIN1077IN1077&oq=cl&gs_lcrp=EgZjaHJvbWUqDQgCEAAYgwEYsQMYgAQyBggAEEUYOTINCAEQABiDARixAxiABDINCAIQABiDARixAxiABDIQCAMQABiDARixAxiABBiKBTINCAQQABiDARixAxiABDIKCAUQABixAxiABDINCAYQABiDARixAxiABDIQCAcQABiDARixAxiABBiKBTIKCAgQABixAxiABDIQCAkQLhjHARixAxjRAxiABNIBCDE5ODJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&safe=active&ssui=on
+  https://accounts.google.com/v3/signin/challenge/pwd?TL=AIgtPP2Gi6_9zyDsf5_EZin5aQYADL2kM95bHhqDIguhQSJbpl0wabebp8TO68i3&checkConnection=youtube%3A191&checkedDomains=youtube&cid=1&continue=https%3A%2F%2Fwww.google.com%2F&dsh=S-1694358073%3A1776243449274912&flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=AT1y2_W60veCGtzUXPiWr6bl9A7RGf5a0WnZ7KHfPuUSg-YaznY9YoTD_4XWNrqCzUQjKKxJF2KTQQ&pstMsg=1
+  https://accounts.google.com/AddSession?Email=15sh0313%40hyd.silveroaks.co.in&continue=https%3A%2F%2Fwww.google.com%2F
+  https://accounts.google.com/ServiceLogin?continue=https%3A%2F%2Fwww.google.com%2F&Email=15sh0313%40hyd.silveroaks.co.in
+  https://accounts.google.com/InteractiveLogin?Email=15sh0313@hyd.silveroaks.co.in&continue=https://www.google.com/&dsh=S-1694358073:1776243449274912
+
+----- SUSPICIOUS FILES -----
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-console-l1-1-0.dll', 'filename': 'api-ms-win-core-console-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-console-l1-2-0.dll', 'filename': 'api-ms-win-core-console-l1-2-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-datetime-l1-1-0.dll', 'filename': 'api-ms-win-core-datetime-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-debug-l1-1-0.dll', 'filename': 'api-ms-win-core-debug-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll', 'filename': 'api-ms-win-core-errorhandling-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-fibers-l1-1-0.dll', 'filename': 'api-ms-win-core-fibers-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-file-l1-1-0.dll', 'filename': 'api-ms-win-core-file-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-file-l1-2-0.dll', 'filename': 'api-ms-win-core-file-l1-2-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-file-l2-1-0.dll', 'filename': 'api-ms-win-core-file-l2-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-handle-l1-1-0.dll', 'filename': 'api-ms-win-core-handle-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-heap-l1-1-0.dll', 'filename': 'api-ms-win-core-heap-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-interlocked-l1-1-0.dll', 'filename': 'api-ms-win-core-interlocked-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll', 'filename': 'api-ms-win-core-libraryloader-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious keyword in name, Suspicious extension (.dll) outside trusted location', 'risk': 'High'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-localization-l1-2-0.dll', 'filename': 'api-ms-win-core-localization-l1-2-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-memory-l1-1-0.dll', 'filename': 'api-ms-win-core-memory-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll', 'filename': 'api-ms-win-core-namedpipe-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll', 'filename': 'api-ms-win-core-processenvironment-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-processthreads-l1-1-0.dll', 'filename': 'api-ms-win-core-processthreads-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-processthreads-l1-1-1.dll', 'filename': 'api-ms-win-core-processthreads-l1-1-1.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-profile-l1-1-0.dll', 'filename': 'api-ms-win-core-profile-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll', 'filename': 'api-ms-win-core-rtlsupport-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-string-l1-1-0.dll', 'filename': 'api-ms-win-core-string-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-synch-l1-1-0.dll', 'filename': 'api-ms-win-core-synch-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-synch-l1-2-0.dll', 'filename': 'api-ms-win-core-synch-l1-2-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll', 'filename': 'api-ms-win-core-sysinfo-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-timezone-l1-1-0.dll', 'filename': 'api-ms-win-core-timezone-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-core-util-l1-1-0.dll', 'filename': 'api-ms-win-core-util-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-conio-l1-1-0.dll', 'filename': 'api-ms-win-crt-conio-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-convert-l1-1-0.dll', 'filename': 'api-ms-win-crt-convert-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-environment-l1-1-0.dll', 'filename': 'api-ms-win-crt-environment-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll', 'filename': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-heap-l1-1-0.dll', 'filename': 'api-ms-win-crt-heap-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-locale-l1-1-0.dll', 'filename': 'api-ms-win-crt-locale-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-math-l1-1-0.dll', 'filename': 'api-ms-win-crt-math-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-multibyte-l1-1-0.dll', 'filename': 'api-ms-win-crt-multibyte-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-private-l1-1-0.dll', 'filename': 'api-ms-win-crt-private-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-process-l1-1-0.dll', 'filename': 'api-ms-win-crt-process-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-runtime-l1-1-0.dll', 'filename': 'api-ms-win-crt-runtime-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-stdio-l1-1-0.dll', 'filename': 'api-ms-win-crt-stdio-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-string-l1-1-0.dll', 'filename': 'api-ms-win-crt-string-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-time-l1-1-0.dll', 'filename': 'api-ms-win-crt-time-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\api-ms-win-crt-utility-l1-1-0.dll', 'filename': 'api-ms-win-crt-utility-l1-1-0.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\attach.dll', 'filename': 'attach.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\awt.dll', 'filename': 'awt.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\dt_shmem.dll', 'filename': 'dt_shmem.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\dt_socket.dll', 'filename': 'dt_socket.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\extnet.dll', 'filename': 'extnet.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\fontmanager.dll', 'filename': 'fontmanager.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\freetype.dll', 'filename': 'freetype.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+  {'file': 'C:\\Users\\PC01\\.jdks\\openjdk-23.0.1\\bin\\instrument.dll', 'filename': 'instrument.dll', 'extension': '.dll', 'reasons': 'Suspicious extension (.dll) outside trusted location', 'risk': 'Medium'}
+
+----- SUSPICIOUS DOMAINS -----
+
+----- ML ANOMALIES (High Risk) -----
+
+============================================================
+  END OF REPORT
+============================================================
